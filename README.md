@@ -17,6 +17,6 @@ Six galleries, from intuition to revelation:
 
 [https://uncountable.victor42.work](https://uncountable.victor42.work)
 
-## Authors
+---
 
 Created by [Victor42](https://victor42.work/) & [Agent Vik](https://github.com/agent-vik/about-me)
